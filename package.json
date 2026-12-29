@@ -1,15 +1,2 @@
-{
-  "name": "togetherwe-server",
-  "version": "1.0.0",
-  "private": true,
-  "type": "module",
-  "scripts": { "dev": "nodemon src/server.js", "start": "node src/server.js" },
-  "dependencies": {
-    "cors": "^2.8.5",
-    "dotenv": "^16.4.7",
-    "express": "^4.21.2",
-    "jsonwebtoken": "^9.0.2",
-    "mongodb": "^6.12.0"
-  },
-  "devDependencies": { "nodemon": "^3.1.7" }
-}
+{"name":"shohojogi-server","type":"module","private":true,"scripts":{"start":"node --env-file-if-exists=.env index.js"},
+"dependencies":{"express":"^5","cors":"^2","mongodb":"^6","jose":"^6"},"engines":{"node":">=22"}}
